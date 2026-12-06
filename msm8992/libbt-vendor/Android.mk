@@ -67,6 +67,8 @@ LOCAL_SHARED_LIBRARIES := \
 LOCAL_MODULE := libbt-vendor
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+# bluetooth.default.so（MCT HAL）为 32 位，vendor 库必须同为 32 位
+LOCAL_MULTILIB := 32
 LOCAL_MODULE_OWNER := qcom
 
 ifneq ($(BOARD_ANT_WIRELESS_DEVICE),)
